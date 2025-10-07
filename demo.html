@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClimateAdapt Kenya - Demo Guide</title>
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 2rem;
+            background: #f9fafb;
+            color: #1f2937;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+        h1 {
+            color: #1e3a8a;
+            margin-bottom: 1rem;
+        }
+        .demo-step {
+            background: #f3f4f6;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 0.5rem;
+            border-left: 4px solid #1e3a8a;
+        }
+        .demo-step h3 {
+            margin-top: 0;
+            color: #1e3a8a;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #1e3a8a, #059669);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            margin: 0.5rem 0.5rem 0.5rem 0;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        .feature-item {
+            background: #ecfdf5;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            border-left: 4px solid #059669;
+        }
+        .feature-item h4 {
+            margin-top: 0;
+            color: #059669;
+        }
+        .code {
+            background: #1f2937;
+            color: #f9fafb;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            font-family: 'Courier New', monospace;
+            margin: 1rem 0;
+            overflow-x: auto;
+        }
+        .kenya-flag {
+            width: 60px;
+            height: 45px;
+            margin: 0 auto 1rem;
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+        .flag-stripe {
+            height: 15px;
+            width: 100%;
+        }
+        .flag-stripe.red { background-color: #E31E24; }
+        .flag-stripe.green { background-color: #006644; }
+        .flag-stripe.black { background-color: #000000; }
+        .highlight {
+            background: #fef3c7;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="kenya-flag">
+            <div class="flag-stripe red"></div>
+            <div class="flag-stripe green"></div>
+            <div class="flag-stripe black"></div>
+        </div>
+        
+        <h1>🌱 ClimateAdapt Kenya - MVP Demo</h1>
+        
+        <p>Welcome to the ClimateAdapt Kenya learning platform! This MVP demonstrates a comprehensive climate adaptation platform designed specifically for Kenyan farmers.</p>
+
+        <div class="demo-step">
+            <h3>🚀 Quick Start</h3>
+            <p>To run the application:</p>
+            <div class="code">
+# Start a local server (choose one):
+python -m http.server 8000
+# OR
+npx serve .
+# OR
+php -S localhost:8000
+
+# Then open: http://localhost:8000
+            </div>
+            <a href="index.html" class="btn">Open Application</a>
+        </div>
+
+        <div class="demo-step">
+            <h3>📱 Demo Walkthrough</h3>
+            <ol>
+                <li><strong>Registration:</strong> Fill out the farmer registration form with Kenyan-specific fields</li>
+                <li><strong>Dashboard:</strong> Explore the personalized dashboard with weather updates and recommendations</li>
+                <li><strong>Learning:</strong> Try the interactive modules with video, audio, and quiz content</li>
+                <li><strong>Community:</strong> Browse forum posts and create new discussions</li>
+                <li><strong>Knowledge Library:</strong> Explore indigenous knowledge and modern science</li>
+                <li><strong>Profile:</strong> View learning progress and achievements</li>
+            </ol>
+        </div>
+
+        <div class="demo-step">
+            <h3>✨ Key Features Demonstrated</h3>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <h4>🇰🇪 Kenyan Cultural Integration</h4>
+                    <p>Flag colors, local languages, county selection, and indigenous knowledge</p>
+                </div>
+                <div class="feature-item">
+                    <h4>📱 Mobile-First Design</h4>
+                    <p>Responsive design optimized for smartphones and rural connectivity</p>
+                </div>
+                <div class="feature-item">
+                    <h4>🎓 Interactive Learning</h4>
+                    <p>Video lessons, audio narration, quizzes, and progress tracking</p>
+                </div>
+                <div class="feature-item">
+                    <h4>🤝 Community Features</h4>
+                    <p>Discussion forums, peer sharing, and farmer testimonials</p>
+                </div>
+                <div class="feature-item">
+                    <h4>🌐 Offline Functionality</h4>
+                    <p>PWA capabilities, offline content, and background sync</p>
+                </div>
+                <div class="feature-item">
+                    <h4>🎯 Personalization</h4>
+                    <p>AI-driven recommendations based on farming type and location</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="demo-step">
+            <h3>📊 Sample Data Included</h3>
+            <ul>
+                <li><strong>10 Learning Modules:</strong> Water harvesting, soil conservation, drought-resistant crops, etc.</li>
+                <li><strong>Community Posts:</strong> Realistic farmer discussions from different counties</li>
+                <li><strong>Indigenous Knowledge:</strong> Traditional weather prediction methods from Maasai, Kikuyu, Kalenjin, Luo communities</li>
+                <li><strong>Success Stories:</strong> Case studies from Kitui, Nyeri, and Makueni counties</li>
+                <li><strong>Weather Data:</strong> Sample weather information for major Kenyan counties</li>
+            </ul>
+        </div>
+
+        <div class="demo-step">
+            <h3>🔧 Technical Features</h3>
+            <ul>
+                <li><strong>Progressive Web App:</strong> Install as native app on mobile devices</li>
+                <li><strong>Service Worker:</strong> Offline functionality and background sync</li>
+                <li><strong>Local Storage:</strong> User progress and preferences saved locally</li>
+                <li><strong>Responsive Design:</strong> Works on all screen sizes</li>
+                <li><strong>Accessibility:</strong> High contrast, large buttons, keyboard navigation</li>
+            </ul>
+        </div>
+
+        <div class="demo-step">
+            <h3>🌍 Impact Goals</h3>
+            <p>This platform is designed to:</p>
+            <ul>
+                <li>Train <span class="highlight">50,000 farmers</span> across Kenya's 47 counties</li>
+                <li>Bridge indigenous knowledge with modern climate science</li>
+                <li>Provide accessible learning for rural communities</li>
+                <li>Build climate resilience through education</li>
+                <li>Create a supportive farming community network</li>
+            </ul>
+        </div>
+
+        <div class="demo-step">
+            <h3>🚧 Next Steps for Production</h3>
+            <ul>
+                <li>Backend API development and database integration</li>
+                <li>SMS gateway integration (Africa's Talking)</li>
+                <li>Weather API integration (Kenya Met Department)</li>
+                <li>Payment integration (M-Pesa)</li>
+                <li>Content management system</li>
+                <li>Analytics and user tracking</li>
+                <li>Multi-language content expansion</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="index.html" class="btn">🚀 Launch Application</a>
+            <a href="README.md" class="btn">📖 Read Documentation</a>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem; color: #6b7280; font-size: 0.9rem;">
+            <p><strong>ClimateAdapt Kenya</strong> - Empowering farmers with climate knowledge through technology and tradition</p>
+            <p>🇰🇪 Built with ❤️ for Kenyan farmers and rural communities</p>
+        </div>
+    </div>
+</body>
+</html>

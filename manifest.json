@@ -1,0 +1,93 @@
+{
+  "name": "ClimateAdapt Kenya - Climate Learning Platform",
+  "short_name": "ClimateAdapt",
+  "description": "Empowering Kenyan farmers with climate adaptation knowledge through indigenous wisdom and modern science",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "agriculture", "climate", "productivity"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiMxZTNhOGEiLz4KPHBhdGggZD0iTTk2IDQ4TDEyMCA3Mkw5NiAxMjBMNzIgNzJMOTYgNDhaIiBmaWxsPSIjMTBiOTgxIi8+CjxwYXRoIGQ9Ik00OCA5NkwyNCA3Mkw0OCA5NkwyNCAxMjBMNDggMTQ0TDcyIDEyMEw0OCA5NloiIGZpbGw9IiNmZjYzNDciLz4KPHBhdGggZD0iTTE0NCA5NkwxNjggNzJMMTQ0IDk2TDE2OCAxMjBMMTQ0IDE0NEwxMjAgMTIwTDE0NCA5NloiIGZpbGw9IiNmZjYzNDciLz4KPC9zdmc+Cg==",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iNjQiIGZpbGw9IiMxZTNhOGEiLz4KPHBhdGggZD0iTTI1NiAxMjhMMzIwIDE5MkwyNTYgMzIwTDE5MiAxOTJMMjU2IDEyOFoiIGZpbGw9IiMxMGI5ODEiLz4KPHBhdGggZD0iTTEyOCAyNTZMNjQgMTkyTDEyOCAyNTZMNjQgMzIwTDEyOCAzODRMMTkyIDMyMEwxMjggMjU2WiIgZmlsbD0iI2ZmNjM0NyIvPgo8cGF0aCBkPSJNMzg0IDI1Nkw0NDggMTkyTDM4NCAyNTZMNDQ4IDMyMEwzODQgMzg0TDMyMCAzMjBMMzg0IDI1NloiIGZpbGw9IiNmZjYzNDciLz4KPC9zdmc+Cg==",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTI4MCIgaGVpZ2h0PSI3MjAiIHZpZXdCb3g9IjAgMCAxMjgwIDcyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjEyODAiIGhlaWdodD0iNzIwIiBmaWxsPSIjZjlmYWZiIi8+CjxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjQwIiByeD0iMTYiIGZpbGw9IndoaXRlIiBzdHJva2U9IiNlNWU3ZWIiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSI2NDAiIHk9IjEwMCIgZmlsbD0iIzFlM2E4YSIgZm9udC1mYW1pbHk9IkludGVyLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjQ4IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DbGltYXRlQWRhcHQgS2VueWE8L3RleHQ+Cjx0ZXh0IHg9IjY0MCIgeT0iMTYwIiBmaWxsPSIjNjc3MjgwIiBmb250LWZhbWlseT0iSW50ZXIsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVtcG93ZXJpbmcgZmFybWVycyB3aXRoIGNsaW1hdGUga25vd2xlZGdlPC90ZXh0Pgo8cmVjdCB4PSIxNjAiIHk9IjIyMCIgd2lkdGg9IjM2MCIgaGVpZ2h0PSIyNDAiIHJ4PSIxMiIgZmlsbD0iIzFlM2E4YSIvPgo8dGV4dCB4PSIzNDAiIHk9IjM0MCIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJJbnRlciwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TGVhcm5pbmcgTW9kdWxlczwvdGV4dD4KPHJlY3QgeD0iNTYwIiB5PSIyMjAiIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiByeD0iMTIiIGZpbGw9IiMxMGI5ODEiLz4KPHRleHQgeD0iNzQwIiB5PSIzNDAiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0iSW50ZXIsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNvbW11bml0eTwvdGV4dD4KPHJlY3QgeD0iOTYwIiB5PSIyMjAiIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiByeD0iMTIiIGZpbGw9IiNkYzI2MjYiLz4KPHRleHQgeD0iMTE0MCIgeT0iMzQwIiBmaWxsPSJ3aGl0ZSIgZm9udC1mYW1pbHk9IkludGVyLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5XZWF0aGVyIFVwZGF0ZXM8L3RleHQ+Cjx0ZXh0IHg9IjY0MCIgeT0iNTIwIiBmaWxsPSIjNjc3MjgwIiBmb250LWZhbWlseT0iSW50ZXIsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1vYmlsZS1maXJzdCBjbGltYXRlIGFkYXB0YXRpb24gcGxhdGZvcm0gZm9yIEtlbnlhbjwvdGV4dD4KPC9zdmc+Cg==",
+      "sizes": "1280x720",
+      "type": "image/svg+xml",
+      "form_factor": "wide",
+      "label": "ClimateAdapt Kenya Dashboard"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNzUwIiBoZWlnaHQ9IjEzMzQiIHZpZXdCb3g9IjAgMCA3NTAgMTMzNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9Ijc1MCIgaGVpZ2h0PSIxMzM0IiBmaWxsPSIjZjlmYWZiIi8+CjxyZWN0IHg9IjIwIiB5PSI0MCIgd2lkdGg9IjcxMCIgaGVpZ2h0PSIxMjU0IiByeD0iMTYiIGZpbGw9IndoaXRlIiBzdHJva2U9IiNlNWU3ZWIiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIzNzUiIHk9IjEwMCIgZmlsbD0iIzFlM2E4YSIgZm9udC1mYW1pbHk9IkludGVyLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjMyIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DbGltYXRlQWRhcHQ8L3RleHQ+Cjx0ZXh0IHg9IjM3NSIgeT0iMTQwIiBmaWxsPSIjNjc3MjgwIiBmb250LWZhbWlseT0iSW50ZXIsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPktlbnlhPC90ZXh0Pgo8cmVjdCB4PSI0MCIgeT0iMTgwIiB3aWR0aD0iNjMwIiBoZWlnaHQ9IjE2MCIgcng9IjEyIiBmaWxsPSIjMWUzYThhIi8+Cjx0ZXh0IHg9IjM1NSIgeT0iMjYwIiBmaWxsPSJ3aGl0ZSIgZm9udC1mYW1pbHk9IkludGVyLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5XZWF0aGVyIFVwZGF0ZTwvdGV4dD4KPHJlY3QgeD0iNDAiIHk9IjM2MCIgd2lkdGg9IjYzMCIgaGVpZ2h0PSIxNjAiIHJ4PSIxMiIgZmlsbD0iIzEwYjk4MSIvPgo8dGV4dCB4PSIzNTUiIHk9IjQ0MCIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJJbnRlciwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UHJvZ3Jlc3MgVHJhY2tlcjwvdGV4dD4KPHJlY3QgeD0iNDAiIHk9IjU0MCIgd2lkdGg9IjYzMCIgaGVpZ2h0PSIxNjAiIHJ4PSIxMiIgZmlsbD0iI2RjMjYyNiIvPgo8dGV4dCB4PSIzNTUiIHk9IjYyMCIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJJbnRlciwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UmVjb21tZW5kZWQgTW9kdWxlczwvdGV4dD4KPHJlY3QgeD0iNDAiIHk9IjcyMCIgd2lkdGg9IjYzMCIgaGVpZ2h0PSIxNjAiIHJ4PSIxMiIgZmlsbD0iIzA1OTY2OSIvPgo8dGV4dCB4PSIzNTUiIHk9IjgwMCIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJJbnRlciwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q29tbXVuaXR5PC90ZXh0Pgo8dGV4dCB4PSIzNzUiIHk9IjEwMjAiIGZpbGw9IiM2NzcyODAiIGZvbnQtZmFtaWx5PSJJbnRlciwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TGVhcm4gYWJvdXQgY2xpbWF0ZSBhZGFwdGF0aW9uPC90ZXh0Pgo8L3N2Zz4K",
+      "sizes": "750x1334",
+      "type": "image/svg+xml",
+      "form_factor": "narrow",
+      "label": "ClimateAdapt Kenya Mobile View"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Learning Modules",
+      "short_name": "Learn",
+      "description": "Access climate adaptation learning modules",
+      "url": "/?section=learn",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTYiIGhlaWdodD0iOTYiIHZpZXdCb3g9IjAgMCA5NiA5NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMTIiIGZpbGw9IiMxZTNhOGEiLz4KPHBhdGggZD0iTTQ4IDI0TDYwIDM2TDQ4IDYwTDM2IDM2TDQ4IDI0WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Community Forum",
+      "short_name": "Community",
+      "description": "Connect with other farmers",
+      "url": "/?section=community",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTYiIGhlaWdodD0iOTYiIHZpZXdCb3g9IjAgMCA5NiA5NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMTIiIGZpbGw9IiMxMGI5ODEiLz4KPGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMTIiIGZpbGw9IndoaXRlIi8+CjxjaXJjbGUgY3g9IjY0IiBjeT0iMzIiIHI9IjEyIiBmaWxsPSJ3aGl0ZSIvPgo8Y2lyY2xlIGN4PSI0OCIgY3k9IjY0IiByPSIxMiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Weather Updates",
+      "short_name": "Weather",
+      "description": "Check local weather conditions",
+      "url": "/?section=dashboard",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTYiIGhlaWdodD0iOTYiIHZpZXdCb3g9IjAgMCA5NiA5NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMTIiIGZpbGw9IiNkYzI2MjYiLz4KPHBhdGggZD0iTTQ4IDIwQzQwIDIwIDM0IDI2IDM0IDM0VjQ4SDI0QzE2IDQ4IDEwIDU0IDEwIDYyUzE2IDc2IDI0IDc2SDQ4QzU2IDc2IDYyIDcwIDYyIDYyVjM0QzYyIDI2IDU2IDIwIDQ4IDIwWiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  }
+}
